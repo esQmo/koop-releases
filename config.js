@@ -31,10 +31,10 @@ window.KOOP_RELEASE = {
 
   // Notes de version affichées sur la page
   releaseNotes: [
+    "Swipe : un fil plein écran en vidéo pour découvrir les articles comme sur TikTok, avec actions en un geste.",
     "Fil Explorer classé par proximité (Kinshasa, Lubumbashi, Goma et autres villes de RDC).",
-    "Recherche avancée par catégorie, sous-catégorie, localisation et filtres dédiés.",
-    "Chat direct avec offres de prix, réservation et confirmation de remise sécurisée.",
-    "Boutiques vendeurs, annonces en vedette et fil Swipe vidéo pour découvrir les articles.",
-    "Annonces officielles en temps réel et alertes push sur vos messages et réservations."
+    "Notifications en temps réel : messages, offres de prix, réservations, ventes, favoris et nouvelles annonces pour vos recherches.",
+    "Messagerie intégrée : discutez avec le vendeur, négociez, réservez l'article et confirmez la remise.",
+    "Boutiques vendeurs, annonces en vedette et recherche avancée par catégorie et localisation."
   ]
 };
