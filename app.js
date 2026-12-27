@@ -49,11 +49,9 @@
     if (el) el.textContent = value;
   }
 
-  setText("channel-label", cfg.channelLabel);
   setText("meta-version", cfg.version ? "Version " + cfg.version : "");
   setText("meta-size", cfg.fileSize);
   setText("meta-android", cfg.minAndroid);
-  setText("playstore-status", cfg.playStoreStatus);
   setText("step-filename", cfg.fileName);
   setText("notes-title", cfg.version ? "Nouveautés de la version " + cfg.version : "");
   setText("notes-date", cfg.releaseDate ? "Publiée en " + cfg.releaseDate.toLowerCase() : "");
@@ -97,29 +95,6 @@
       });
       dlLabel.textContent = "APK bientôt disponible";
       if (dlNotice) dlNotice.hidden = false;
-    }
-  }
-
-  // Optional SHA-256 verification block
-  var sha = typeof cfg.sha256 === "string" ? cfg.sha256.trim() : "";
-  var shaBox = document.getElementById("sha256-box");
-  var shaVal = document.getElementById("sha256-value");
-  var copyBtn = document.getElementById("copy-sha-btn");
-
-  if (sha && shaBox && shaVal) {
-    shaVal.textContent = sha;
-    shaBox.hidden = false;
-    if (copyBtn) {
-      copyBtn.addEventListener("click", function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(sha).then(function () {
-            copyBtn.textContent = "Copié";
-            setTimeout(function () {
-              copyBtn.textContent = "Copier";
-            }, 2000);
-          }).catch(function () {});
-        }
-      });
     }
   }
 

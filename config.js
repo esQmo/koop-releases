@@ -10,7 +10,6 @@ window.KOOP_RELEASE = {
   releaseDate: "Décembre 2026",
   minAndroid: "Android 7.0+",
   fileSize: "6,9 Mo",
-  channelLabel: "Accès anticipé · Avant le Play Store",
 
   // URL HTTPS directe du fichier APK signé.
   downloadUrl: "https://github.com/esQmo/koop-releases/releases/download/v1.0.0/koop-v1.0.0.apk",
@@ -18,12 +17,8 @@ window.KOOP_RELEASE = {
   // Nom du fichier affiché à l'utilisateur
   fileName: "koop-v1.0.0.apk",
 
-  // Empreinte SHA-256 optionnelle de l'APK signé (pour vérification d'authenticité)
-  // Laissez vide ("") pour masquer le bloc SHA-256.
+  // Empreinte SHA-256 mise à jour automatiquement par CI (non affichée sur la page)
   sha256: "9e87698c61ae9b67ece7c07bf34237cf671fc0da48af6d4de1c2c0babf4cfd2b",
-
-  // Statut Google Play affiché dans le bandeau et la FAQ
-  playStoreStatus: "Validation en cours sur Google Play",
 
   // Contact / support pour les premiers testeurs (laissez vide pour masquer le bouton)
   supportEmail: "",
