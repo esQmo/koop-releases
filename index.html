@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Koop — Télécharger l'application Android (APK)</title>
+    <meta
+      name="description"
+      content="Téléchargez la version Android officielle de Koop en accès anticipé avant la sortie sur Google Play. Trouvez les annonces les plus proches de chez vous à Kinshasa, Lubumbashi, Goma et partout en RDC."
+    />
+    <meta name="theme-color" content="#faf9f6" id="meta-theme-color" />
+    <meta property="og:title" content="Koop — Achetez et vendez près de chez vous en RDC" />
+    <meta
+      property="og:description"
+      content="Téléchargez l'APK Android officiel de Koop en accès anticipé avant le Google Play Store."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preload" href="./fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Koop accueil">
+          <svg class="brand-mark" width="30" height="30" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <rect width="100" height="100" rx="25" fill="#18181B" />
+            <rect class="mark-border" x="1.5" y="1.5" width="97" height="97" rx="23.5" stroke-width="3" />
+            <g transform="translate(13, 13) scale(0.74)">
+              <path d="M 17 8 L 25.8 8 L 25.8 30.6 L 36.2 18.5 L 46.2 18.5 L 34.2 32.4 L 47.2 47.5 L 37.2 47.5 L 28.4 37.3 L 25.8 40.3 L 25.8 47.5 L 17 47.5 Z" fill="#FAF9F6" />
+              <path fill-rule="evenodd" d="M 53.25 33 A 15.5 15.2 0 1 0 84.25 33 A 15.5 15.2 0 1 0 53.25 33 Z M 61.45 33 A 7.3 8.2 0 1 0 76.05 33 A 7.3 8.2 0 1 0 61.45 33 Z" fill="#FAF9F6" />
+              <path fill-rule="evenodd" d="M 15.75 67 A 15.5 15.2 0 1 0 46.75 67 A 15.5 15.2 0 1 0 15.75 67 Z M 23.95 67 A 7.3 8.2 0 1 0 38.55 67 A 7.3 8.2 0 1 0 23.95 67 Z" fill="#2DD4BF" />
+              <path fill-rule="evenodd" d="M 53.25 52.5 L 61.55 52.5 L 61.55 56.4 C 63.1 53.7 66.2 51.8 70.2 51.8 C 78 51.8 84.25 58.61 84.25 67 C 84.25 75.39 78 82.2 70.2 82.2 C 66.2 82.2 63.1 80.3 61.55 77.6 L 61.55 92 L 53.25 92 Z M 61.65 67 A 7.2 8.2 0 1 0 76.05 67 A 7.2 8.2 0 1 0 61.65 67 Z" fill="#FAF9F6" />
+            </g>
+          </svg>
+          <svg class="brand-wordmark" width="58" height="22" viewBox="0 0 146 56" fill="none" role="img" aria-label="koop.">
+            <path d="M 2 3 L 10.8 3 L 10.8 25.6 L 21.2 13.5 L 31.2 13.5 L 19.2 27.4 L 32.2 42.5 L 22.2 42.5 L 13.4 32.3 L 10.8 35.3 L 10.8 42.5 L 2 42.5 Z" fill="currentColor" />
+            <path fill-rule="evenodd" d="M 31.5 28 A 15.5 15.2 0 1 0 62.5 28 A 15.5 15.2 0 1 0 31.5 28 Z M 39.7 28 A 7.3 8.2 0 1 0 54.3 28 A 7.3 8.2 0 1 0 39.7 28 Z" fill="currentColor" />
+            <path fill-rule="evenodd" d="M 65 28 A 15.5 15.2 0 1 0 96 28 A 15.5 15.2 0 1 0 65 28 Z M 73.2 28 A 7.3 8.2 0 1 0 87.8 28 A 7.3 8.2 0 1 0 73.2 28 Z" fill="currentColor" />
+            <path fill-rule="evenodd" d="M 99.5 13.5 L 107.8 13.5 L 107.8 17.4 C 109.35 14.7 112.45 12.8 116.45 12.8 C 124.25 12.8 130.5 19.61 130.5 28 C 130.5 36.39 124.25 43.2 116.45 43.2 C 112.45 43.2 109.35 41.3 107.8 38.6 L 107.8 53 L 99.5 53 Z M 107.9 28 A 7.2 8.2 0 1 0 122.3 28 A 7.2 8.2 0 1 0 107.9 28 Z" fill="currentColor" />
+            <circle cx="139.2" cy="38" r="4.6" fill="var(--brand-accent)" />
+          </svg>
+        </a>
+
+        <nav class="header-actions" aria-label="Navigation principale">
+          <a href="#installer" class="header-link">Installer</a>
+          <a href="#faq" class="header-link">FAQ</a>
+          <button type="button" id="theme-toggle" class="icon-btn" aria-label="Changer le thème" title="Clair / Sombre">
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="channel-label">Accès anticipé · Avant le Play Store</span>
+            </div>
+
+            <h1>Achetez et vendez près de chez vous, sans le superflu.</h1>
+
+            <p class="hero-subtitle">
+              Découvrez les annonces classées par proximité à Kinshasa, Lubumbashi, Goma et partout en RDC — avec des
+              <strong>vendeurs vérifiés</strong>, le chat direct et des remises sécurisées.
+            </p>
+
+            <div class="download-panel">
+              <div class="download-actions">
+                <a
+                  id="download-btn"
+                  href="#installer"
+                  class="btn-primary btn-download"
+                  aria-disabled="true"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3v12"></path>
+                    <path d="m7 10 5 5 5-5"></path>
+                    <path d="M5 21h14"></path>
+                  </svg>
+                  <span id="download-btn-label">Préparation de l'APK…</span>
+                </a>
+                <a href="#installer" class="btn-secondary">Comment installer ?</a>
+              </div>
+
+              <div class="meta-row" id="release-meta">
+                <span id="meta-version">Version 1.0.0</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span id="meta-size">5,3 Mo</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span id="meta-android">Android 7.0+</span>
+              </div>
+
+              <p id="download-notice" class="download-notice" hidden>
+                Le fichier APK signé est en cours de publication. Revenez ici très bientôt ou contactez-nous pour
+                recevoir le lien dès sa mise en ligne.
+              </p>
+
+              <p class="playstore-note">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 6v6l4 2"></path>
+                </svg>
+                <span id="playstore-status">Validation en cours sur Google Play</span>
+              </p>
+
+              <div id="sha256-box" class="checksum-box" hidden>
+                <div class="checksum-head">
+                  <span class="checksum-label">Empreinte SHA-256 officielle</span>
+                  <button type="button" id="copy-sha-btn" class="copy-btn">Copier</button>
+                </div>
+                <code id="sha256-value" class="checksum-value"></code>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clair Mobile Preview Mockup -->
+          <div class="hero-visual" aria-hidden="true">
+            <div class="phone-frame">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="app-topbar">
+                  <div class="app-brand">
+                    <span class="mini-mark">
+                      <svg width="18" height="18" viewBox="0 0 100 100" fill="none">
+                        <rect width="100" height="100" rx="25" fill="#18181B" />
+                        <g transform="translate(13, 13) scale(0.74)">
+                          <path d="M 17 8 L 25.8 8 L 25.8 30.6 L 36.2 18.5 L 46.2 18.5 L 34.2 32.4 L 47.2 47.5 L 37.2 47.5 L 28.4 37.3 L 25.8 40.3 L 25.8 47.5 L 17 47.5 Z" fill="#FAF9F6" />
+                          <path fill-rule="evenodd" d="M 53.25 33 A 15.5 15.2 0 1 0 84.25 33 A 15.5 15.2 0 1 0 53.25 33 Z M 61.45 33 A 7.3 8.2 0 1 0 76.05 33 A 7.3 8.2 0 1 0 61.45 33 Z" fill="#FAF9F6" />
+                          <path fill-rule="evenodd" d="M 15.75 67 A 15.5 15.2 0 1 0 46.75 67 A 15.5 15.2 0 1 0 15.75 67 Z M 23.95 67 A 7.3 8.2 0 1 0 38.55 67 A 7.3 8.2 0 1 0 23.95 67 Z" fill="#2DD4BF" />
+                          <path fill-rule="evenodd" d="M 53.25 52.5 L 61.55 52.5 L 61.55 56.4 C 63.1 53.7 66.2 51.8 70.2 51.8 C 78 51.8 84.25 58.61 84.25 67 C 84.25 75.39 78 82.2 70.2 82.2 C 66.2 82.2 63.1 80.3 61.55 77.6 L 61.55 92 L 53.25 92 Z M 61.65 67 A 7.2 8.2 0 1 0 76.05 67 A 7.2 8.2 0 1 0 61.65 67 Z" fill="#FAF9F6" />
+                        </g>
+                      </svg>
+                    </span>
+                    <span class="mini-wordmark">koop<span class="accent-dot">.</span></span>
+                  </div>
+                  <span class="mini-city">Kinshasa</span>
+                </div>
+
+                <div class="mini-search">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-3.5-3.5"></path>
+                  </svg>
+                  <span>Rechercher sur Koop…</span>
+                </div>
+
+                <div class="mini-banner">
+                  <span class="mini-banner-eyebrow">MARCHÉ LOCAL · RDC</span>
+                  <div class="mini-banner-title">Vendez plus vite près de chez vous</div>
+                  <span class="mini-banner-cta">Publier une annonce</span>
+                </div>
+
+                <div class="mini-chips">
+                  <span class="mini-chip active">Tout</span>
+                  <span class="mini-chip">Tech</span>
+                  <span class="mini-chip">Mode</span>
+                  <span class="mini-chip">Maison</span>
+                </div>
+
+                <div class="mini-grid">
+                  <div class="mini-card">
+                    <div class="mini-thumb thumb-tech">
+                      <span class="mini-badge-pro">PRO</span>
+                    </div>
+                    <div class="mini-card-body">
+                      <div class="mini-price">680 $</div>
+                      <div class="mini-title">iPhone 14 Pro · 256 Go</div>
+                      <div class="mini-loc">Gombe, Kinshasa · 2 km</div>
+                    </div>
+                  </div>
+
+                  <div class="mini-card">
+                    <div class="mini-thumb thumb-home"></div>
+                    <div class="mini-card-body">
+                      <div class="mini-price">450 000 CDF</div>
+                      <div class="mini-title">Générateur 3,5 kVA</div>
+                      <div class="mini-loc">Lubumbashi · Vérifié</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mini-chat">
+                  <span class="mini-chat-dot"></span>
+                  <span>Offre reçue : <strong>160 $</strong> · Retrait Gombe</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="section">
+        <div class="container">
+          <div class="feature-grid">
+            <article class="card">
+              <div class="card-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <h2>Résultats près de chez vous</h2>
+              <p>
+                Les annonces de votre commune ou ville s'affichent en premier grâce à la géolocalisation, pour acheter
+                vite et éviter les longs déplacements.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                </svg>
+              </div>
+              <h2>Chat direct &amp; offres</h2>
+              <p>
+                Discutez directement avec les vendeurs, envoyez une offre de prix, réservez l'article avant de vous
+                déplacer et confirmez la remise en personne.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"></path>
+                  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                  <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"></path>
+                  <path d="M2 7h20"></path>
+                </svg>
+              </div>
+              <h2>Boutiques &amp; vidéos</h2>
+              <p>
+                Explorez les boutiques vérifiées près de chez vous et parcourez les articles en vidéo courte dans le fil
+                Swipe.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Install Guide -->
+      <section id="installer" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Guide d'installation</span>
+            <h2>Installer Koop en 3 étapes</h2>
+            <p>
+              Pendant la validation Google Play, Android affiche un avertissement standard pour toute application
+              téléchargée en dehors du store.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="card step-card">
+              <span class="step-num">01</span>
+              <h3>Téléchargez l'APK</h3>
+              <p>
+                Appuyez sur <strong>Télécharger l'APK Android</strong> en haut de cette page pour enregistrer
+                <code id="step-filename" class="inline-code">koop-v1.0.0.apk</code> sur votre téléphone.
+              </p>
+            </article>
+
+            <article class="card step-card">
+              <span class="step-num">02</span>
+              <h3>Autorisez la source</h3>
+              <p>
+                Ouvrez le fichier téléchargé. Si Android le demande, touchez <strong>Paramètres</strong> puis activez
+                <strong>« Autoriser cette source »</strong> pour votre navigateur.
+              </p>
+            </article>
+
+            <article class="card step-card">
+              <span class="step-num">03</span>
+              <h3>Installez et explorez</h3>
+              <p>
+                Revenez en arrière, appuyez sur <strong>Installer</strong> puis ouvrez <strong>Koop</strong>. Choisissez
+                votre ville pour voir les annonces autour de vous.
+              </p>
+            </article>
+          </div>
+
+          <div class="trust-callout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+            <div>
+              <strong>Téléchargement officiel uniquement.</strong>
+              Ne téléchargez jamais Koop depuis un site inconnu ou un lien transféré par un tiers non vérifié.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Release Notes -->
+      <section class="section">
+        <div class="container narrow">
+          <div class="section-head">
+            <span class="eyebrow">Notes de version</span>
+            <h2 id="notes-title">Nouveautés de la version 1.0.0</h2>
+            <p id="notes-date">Publiée en décembre 2026</p>
+          </div>
+
+          <div class="card">
+            <ul id="release-notes-list" class="notes-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section section-alt">
+        <div class="container narrow">
+          <div class="section-head">
+            <span class="eyebrow">Questions fréquentes</span>
+            <h2>Tout savoir avant d'installer</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Pourquoi Koop n'est-il pas encore sur le Google Play Store ?</summary>
+              <p>
+                La publication sur Google Play nécessite plusieurs étapes administratives (enregistrement de
+                l'organisation, vérification d'identité et phase de test). Cet accès anticipé vous permet déjà
+                d'utiliser Koop et de nous envoyer vos retours avant le lancement officiel sur le store.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Le fichier APK est-il sûr à installer ?</summary>
+              <p>
+                Oui, tant que vous le téléchargez depuis cette page officielle. L'application est signée par esQmo
+                Solutions et ne contient aucune publicité intrusive ni logiciel malveillant. Une fois Koop disponible
+                sur Google Play, vous pourrez passer au store en toute simplicité.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Que faire si Android bloque l'installation ou affiche Play Protect ?</summary>
+              <p>
+                C'est un comportement normal pour les applications distribuées hors Google Play avant publication.
+                Assurez-vous que le nom du fichier correspond bien à <code class="inline-code">koop-v1.0.0.apk</code>,
+                autorisez votre navigateur dans les paramètres puis poursuivez l'installation.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>L'application est-elle disponible sur iPhone (iOS) ?</summary>
+              <p>
+                L'accès anticipé est d'abord ouvert sur Android (7.0 et plus). La version iOS suivra après la mise en
+                ligne sur le Play Store.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feedback / Contact -->
+      <section id="contact-section" class="section" hidden>
+        <div class="container narrow">
+          <div class="contact-card">
+            <div>
+              <h2>Un bug, une idée ou envie d'être testeur Play Store ?</h2>
+              <p>
+                Vos retours nous aident directement à améliorer Koop avant le lancement officiel.
+              </p>
+            </div>
+            <div class="contact-actions">
+              <a id="whatsapp-btn" href="#" class="btn-accent" target="_blank" rel="noopener noreferrer" hidden>
+                Écrire sur WhatsApp
+              </a>
+              <a id="email-btn" href="#" class="btn-secondary" hidden>
+                Envoyer un e-mail
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="mini-wordmark">koop<span class="accent-dot">.</span></span>
+          <span class="footer-copy">© 2026 Koop · esQmo Solutions · RDC</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
