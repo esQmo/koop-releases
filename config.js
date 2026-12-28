@@ -5,20 +5,20 @@
 window.KOOP_RELEASE = {
   // Identité de l'application
   appName: "Koop",
-  version: "1.0.0",
-  versionCode: 1,
+  version: "1.1.0",
+  versionCode: 2,
   releaseDate: "Décembre 2026",
   minAndroid: "Android 7.0+",
   fileSize: "6,9 Mo",
 
   // URL HTTPS directe du fichier APK signé.
-  downloadUrl: "https://github.com/esQmo/koop-releases/releases/download/v1.0.0/koop-v1.0.0.apk",
+  downloadUrl: "https://github.com/esQmo/koop-releases/releases/download/v1.1.0/koop-v1.1.0.apk",
 
   // Nom du fichier affiché à l'utilisateur
-  fileName: "koop-v1.0.0.apk",
+  fileName: "koop-v1.1.0.apk",
 
   // Empreinte SHA-256 mise à jour automatiquement par CI (non affichée sur la page)
-  sha256: "9e87698c61ae9b67ece7c07bf34237cf671fc0da48af6d4de1c2c0babf4cfd2b",
+  sha256: "a922566d52e35ad080023e9fd8cf0f606c4f5ffb8f17596ea74b9166b3573c12",
 
   // Contact / support pour les premiers testeurs (laissez vide pour masquer le bouton)
   supportEmail: "",
